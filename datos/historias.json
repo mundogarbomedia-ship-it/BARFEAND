@@ -229,11 +229,147 @@
         }
       },
       "instagram": "",
-      "destacada": true,
+      "destacada": false,
       "permiso": {
         "web": true,
         "instagram": true,
         "fecha": "2026-11-20"
+      },
+      "obsequi": true
+    },
+    {
+      "id": "dogon-2026-12",
+      "fecha": "2026-12-02",
+      "animales": [
+        {
+          "nombre": "Dogon",
+          "especie": "gos",
+          "edad": {
+            "ca": "5 anys",
+            "es": "5 años",
+            "fr": "5 ans"
+          }
+        }
+      ],
+      "receta": "multiproteina",
+      "textos": {
+        "ca": {
+          "text": "El Dogon té uns 5 anys i menja la multiproteïna BARFEAND. Així és la seva hora de menjar: preparem la ració i ell no en perd detall fins que arriba el bol."
+        },
+        "es": {
+          "text": "Dogon tiene unos 5 años y come la multiproteína BARFEAND. Así es su hora de comer: preparamos la ración y él no pierde detalle hasta que llega el bol."
+        },
+        "fr": {
+          "text": "Dogon a environ 5 ans et mange la recette multiprotéines BARFEAND. Voici l’heure de son repas : on prépare sa ration et il ne perd pas une miette jusqu’à l’arrivée de la gamelle."
+        }
+      },
+      "persona": "",
+      "fotos": [
+        {
+          "archivo": "imagenes/historias/dogon-2026-12-1.webp",
+          "ancho": 480,
+          "alto": 600
+        },
+        {
+          "archivo": "imagenes/historias/dogon-2026-12-2.webp",
+          "ancho": 480,
+          "alto": 600
+        }
+      ],
+      "video": {
+        "archivo": "videos/historias/dogon-2026-12.mp4",
+        "portada": "imagenes/historias/dogon-2026-12-video.webp",
+        "ancho": 480,
+        "alto": 854
+      },
+      "enlace": {
+        "ca": {
+          "url": "https://elrebostdelnord.com/producte/multiproteina-paquet/",
+          "texto": "Descobreix la multiproteïna BARFEAND"
+        },
+        "es": {
+          "url": "https://elrebostdelnord.com/producte/multiproteina-paquet/",
+          "texto": "Descubre la multiproteína BARFEAND"
+        },
+        "fr": {
+          "url": "https://elrebostdelnord.com/producte/multiproteina-paquet/",
+          "texto": "Découvrir la recette multiprotéines BARFEAND"
+        }
+      },
+      "instagram": "",
+      "destacada": true,
+      "permiso": {
+        "web": true,
+        "instagram": true,
+        "fecha": "2026-12-02"
+      },
+      "obsequi": true
+    },
+    {
+      "id": "dogon-os-2026-12",
+      "fecha": "2026-12-02",
+      "animales": [
+        {
+          "nombre": "Dogon",
+          "especie": "gos",
+          "edad": {
+            "ca": "5 anys",
+            "es": "5 años",
+            "fr": "5 ans"
+          }
+        }
+      ],
+      "receta": "",
+      "textos": {
+        "ca": {
+          "text": "Capítol 2 del Dogon: avui toca os recreatiu. L’olora, se’l porta a la terrassa i el mossega amb tota la calma."
+        },
+        "es": {
+          "text": "Capítulo 2 de Dogon: hoy toca hueso recreativo. Lo huele, se lo lleva a la terraza y lo muerde con toda la calma."
+        },
+        "fr": {
+          "text": "Chapitre 2 de Dogon : aujourd’hui, os récréatif. Il le renifle, l’emporte sur la terrasse et le ronge en toute tranquillité."
+        }
+      },
+      "persona": "",
+      "fotos": [
+        {
+          "archivo": "imagenes/historias/dogon-os-2026-12-1.webp",
+          "ancho": 480,
+          "alto": 600
+        },
+        {
+          "archivo": "imagenes/historias/dogon-os-2026-12-2.webp",
+          "ancho": 480,
+          "alto": 600
+        }
+      ],
+      "video": {
+        "archivo": "videos/historias/dogon-os-2026-12.mp4",
+        "portada": "imagenes/historias/dogon-os-2026-12-video.webp",
+        "ancho": 480,
+        "alto": 854
+      },
+      "enlace": {
+        "ca": {
+          "url": "/histories-i-experiencies/#historia-dogon-2026-12",
+          "texto": "Mira el capítol 1: l’hora de menjar del Dogon"
+        },
+        "es": {
+          "url": "/es/historias-y-experiencias/#historia-dogon-2026-12",
+          "texto": "Mira el capítulo 1: la hora de comer de Dogon"
+        },
+        "fr": {
+          "url": "/fr/histoires-et-experiences/#historia-dogon-2026-12",
+          "texto": "Voir le chapitre 1 : le repas de Dogon"
+        }
+      },
+      "instagram": "",
+      "destacada": false,
+      "permiso": {
+        "web": true,
+        "instagram": true,
+        "fecha": "2026-12-02"
       },
       "obsequi": true
     }
