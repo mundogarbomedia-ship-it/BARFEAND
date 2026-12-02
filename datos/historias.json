@@ -260,7 +260,7 @@
           "text": "Dogon tiene unos 5 años y come la multiproteína BARFEAND. Así es su hora de comer: preparamos la ración y él no pierde detalle hasta que llega el bol."
         },
         "fr": {
-          "text": "Dogon a environ 5 ans et mange la recette multiprotéines BARFEAND. Voici l’heure de son repas : on prépare sa ration et il ne perd pas une miette jusqu’à l’arrivée de la gamelle."
+          "text": "Dogon a environ 5 ans et mange la recette multiprotéines BARFEAND. Voici l’heure de son repas : on prépare sa ration et il ne perd pas une miette jusqu’à l’arrivée de la gamelle."
         }
       },
       "persona": "",
@@ -363,6 +363,60 @@
           "url": "/fr/histoires-et-experiences/#historia-dogon-2026-12",
           "texto": "Voir le chapitre 1 : le repas de Dogon"
         }
+      },
+      "instagram": "",
+      "destacada": false,
+      "permiso": {
+        "web": true,
+        "instagram": true,
+        "fecha": "2026-12-02"
+      },
+      "obsequi": true
+    },
+    {
+      "id": "sol-2026-12",
+      "fecha": "2026-12-02",
+      "animales": [
+        {
+          "nombre": "Sol",
+          "especie": "gos",
+          "raza": {
+            "ca": "labrador",
+            "es": "labrador",
+            "fr": "labrador"
+          }
+        }
+      ],
+      "receta": "",
+      "textos": {
+        "ca": {
+          "text": "La Sol és una labrador i menja un preparat especial de la carnisseria. Així és la seva hora de menjar: cap al bol i bon profit!"
+        },
+        "es": {
+          "text": "Sol es una labrador y come un preparado especial de la carnicería. Así es su hora de comer: ¡directa al bol y buen provecho!"
+        },
+        "fr": {
+          "text": "Sol est une labrador et mange une préparation spéciale de la boucherie. Voici l’heure de son repas : direction la gamelle, et bon appétit !"
+        }
+      },
+      "persona": "",
+      "fotos": [
+        {
+          "archivo": "imagenes/historias/sol-2026-12-1.webp",
+          "ancho": 480,
+          "alto": 600
+        },
+        {
+          "archivo": "imagenes/historias/sol-2026-12-2.webp",
+          "ancho": 480,
+          "alto": 600
+        }
+      ],
+      "video": {
+        "archivo": "videos/historias/sol-2026-12.mp4",
+        "portada": "imagenes/historias/sol-2026-12-video.webp",
+        "ancho": 720,
+        "alto": 1280
       },
       "instagram": "",
       "destacada": false,
