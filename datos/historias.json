@@ -426,6 +426,83 @@
         "fecha": "2026-12-02"
       },
       "obsequi": true
+    },
+    {
+      "id": "bunny-nick-2026-12",
+      "fecha": "2026-12-09",
+      "animales": [
+        {
+          "nombre": "Bunny",
+          "especie": "gos",
+          "edad": {
+            "ca": "5 anys",
+            "es": "5 años",
+            "fr": "5 ans"
+          }
+        },
+        {
+          "nombre": "Nick",
+          "especie": "gos",
+          "edad": {
+            "ca": "6 anys",
+            "es": "6 años",
+            "fr": "6 ans"
+          }
+        }
+      ],
+      "receta": "multiproteina",
+      "textos": {
+        "ca": {
+          "text": "La Bunny i el Nick «el petit» viuen a la mateixa casa i tots dos mengen la multiproteïna BARFEAND. Primer li toca al Nick, després a la Bunny… i el bol queda ben net!"
+        },
+        "es": {
+          "text": "Bunny y Nick «el petit» viven en la misma casa y los dos comen la multiproteína BARFEAND. Primero le toca a Nick, después a Bunny… ¡y el bol queda bien limpio!"
+        },
+        "fr": {
+          "text": "Bunny et Nick « el petit » vivent dans la même maison et mangent tous les deux la recette multiprotéines BARFEAND. D’abord c’est le tour de Nick, puis celui de Bunny… et la gamelle est toute propre !"
+        }
+      },
+      "persona": "",
+      "fotos": [
+        {
+          "archivo": "imagenes/historias/bunny-nick-2026-12-1.webp",
+          "ancho": 480,
+          "alto": 600
+        },
+        {
+          "archivo": "imagenes/historias/bunny-nick-2026-12-2.webp",
+          "ancho": 480,
+          "alto": 600
+        }
+      ],
+      "video": {
+        "archivo": "videos/historias/bunny-nick-2026-12.mp4",
+        "portada": "imagenes/historias/bunny-nick-2026-12-video.webp",
+        "ancho": 480,
+        "alto": 854
+      },
+      "enlace": {
+        "ca": {
+          "url": "https://elrebostdelnord.com/producte/multiproteina-paquet/",
+          "texto": "Descobreix la multiproteïna BARFEAND"
+        },
+        "es": {
+          "url": "https://elrebostdelnord.com/producte/multiproteina-paquet/",
+          "texto": "Descubre la multiproteína BARFEAND"
+        },
+        "fr": {
+          "url": "https://elrebostdelnord.com/producte/multiproteina-paquet/",
+          "texto": "Découvrir la recette multiprotéines BARFEAND"
+        }
+      },
+      "instagram": "",
+      "destacada": false,
+      "permiso": {
+        "web": true,
+        "instagram": true,
+        "fecha": "2026-12-09"
+      },
+      "obsequi": true
     }
   ]
 }
