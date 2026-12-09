@@ -29,7 +29,7 @@ const SIN_SITEMAP = args.includes("--sin-sitemap");
 const MARCA_INICIO = "<!-- historias:inicio -->";
 const MARCA_FIN = "<!-- historias:fin -->";
 // Versión de css/historias.css: súbela aquí cuando cambie ese CSS y el script la pone en las tres páginas.
-const VERSION_CSS = "20261124";
+const VERSION_CSS = "20261209";
 
 const RECETAS = {
   pollastre: { color: "#FFD01A", ca: "Pollastre", es: "Pollo", fr: "Poulet", menjaCa: "pollastre", menjaEs: "pollo", menjaFr: "du poulet" },
@@ -257,7 +257,8 @@ function pie(h, lang) {
   const t = T[lang];
   const partes = [h.persona && String(h.persona).trim(), t.permiso, h.obsequi ? t.obsequi : ""].filter(Boolean).map(esc);
   const ig = h.instagram ? `<a class="hs-ig" href="${esc(h.instagram)}" target="_blank" rel="noopener noreferrer">${t.instagram}</a>` : "";
-  return `<p class="hs-meta">${partes.join(" · ")}</p>${ig}`;
+  const enlaces = [ig, enlace(h, lang)].filter(Boolean);
+  return `<p class="hs-meta">${partes.join(" · ")}</p>` + (enlaces.length ? `<div class="hs-links">${enlaces.join("")}</div>` : "");
 }
 
 function antesAhora(h, lang) {
@@ -276,7 +277,7 @@ function destacada(h, lang) {
   return `<article id="historia-${h.id}" class="hs-story hs-featured" data-receta="${h.receta || ""}" style="--c:${color(h)}">
         <div class="hs-featured__media${h.video ? " hs-featured__media--video" : ""}">${medio(h, lang)}</div>
         <div class="hs-featured__body">
-          ${partes([etiqueta(h, lang) + `<h3>${esc(nombres(h, lang))}</h3>`, datos(h, lang), textoCorto(h, lang), antesAhora(h, lang), frase(h, lang), galeria(h, lang), pie(h, lang) + enlace(h, lang)], "\n          ")}
+          ${partes([etiqueta(h, lang) + `<h3>${esc(nombres(h, lang))}</h3>`, datos(h, lang), textoCorto(h, lang), antesAhora(h, lang), frase(h, lang), galeria(h, lang), pie(h, lang)], "\n          ")}
         </div>
       </article>`;
 }
@@ -285,7 +286,7 @@ function tarjeta(h, lang) {
   return `<article id="historia-${h.id}" class="hs-story hs-card" data-receta="${h.receta || ""}" style="--c:${color(h)}">
           ${medio(h, lang)}
           <div class="hs-card__body">
-            ${partes([etiqueta(h, lang) + `<h3>${esc(nombres(h, lang))}</h3>`, datos(h, lang), textoCorto(h, lang), frase(h, lang), hay(h, lang, "abans") ? `<details class="hs-more-text"><summary>${T[lang].llegir}</summary>${antesAhora(h, lang)}</details>` : "", galeria(h, lang), pie(h, lang) + enlace(h, lang)], "\n            ")}
+            ${partes([etiqueta(h, lang) + `<h3>${esc(nombres(h, lang))}</h3>`, datos(h, lang), textoCorto(h, lang), frase(h, lang), hay(h, lang, "abans") ? `<details class="hs-more-text"><summary>${T[lang].llegir}</summary>${antesAhora(h, lang)}</details>` : "", galeria(h, lang), pie(h, lang)], "\n            ")}
           </div>
         </article>`;
 }

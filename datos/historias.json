@@ -297,7 +297,7 @@
         }
       },
       "instagram": "https://www.instagram.com/reel/DgcrwtGug2h/",
-      "destacada": true,
+      "destacada": false,
       "permiso": {
         "web": true,
         "instagram": true,
@@ -496,7 +496,7 @@
         }
       },
       "instagram": "",
-      "destacada": false,
+      "destacada": true,
       "permiso": {
         "web": true,
         "instagram": true,
